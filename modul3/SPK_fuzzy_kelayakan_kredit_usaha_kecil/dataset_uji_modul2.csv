@@ -1,0 +1,6 @@
+﻿kasus,penghasilan_juta,pinjaman_juta,skor_hasil_program,kategori_hasil_program,skor_laporan_modul2,kategori_laporan_modul2,catatan
+Kasus 1,2.0,8.0,50.0,Dipertimbangkan,51.06,Dipertimbangkan,Tidak sama—perlu verifikasi tabel laporan vs kode
+Kasus 2,2.0,25.0,17.05,Tidak Layak,50.0,Dipertimbangkan,Tidak sama—perlu verifikasi tabel laporan vs kode
+Kasus 3,7.5,10.0,80.46,Layak,51.41,Dipertimbangkan,Tidak sama—perlu verifikasi tabel laporan vs kode
+Kasus 4,7.5,25.0,50.0,Dipertimbangkan,50.0,Dipertimbangkan,Sama
+Kasus 5,13.0,20.0,81.35,Layak,50.0,Dipertimbangkan,Tidak sama—perlu verifikasi tabel laporan vs kode

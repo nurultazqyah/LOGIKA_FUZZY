@@ -1,0 +1,10 @@
+﻿kode_aturan,penghasilan,pinjaman,konsekuen
+R1,Rendah,Rendah,Dipertimbangkan
+R2,Rendah,Sedang,Tidak Layak
+R3,Rendah,Tinggi,Tidak Layak
+R4,Sedang,Rendah,Layak
+R5,Sedang,Sedang,Dipertimbangkan
+R6,Sedang,Tinggi,Tidak Layak
+R7,Tinggi,Rendah,Layak
+R8,Tinggi,Sedang,Layak
+R9,Tinggi,Tinggi,Dipertimbangkan
